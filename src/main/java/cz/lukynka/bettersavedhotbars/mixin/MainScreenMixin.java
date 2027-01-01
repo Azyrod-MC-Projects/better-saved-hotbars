@@ -76,7 +76,7 @@ public abstract class MainScreenMixin extends Screen {
         if(hasFaded) {
             opacity = 0.001f;
             super.tick();
-            button.visible = false;
+            button.setVisible(false);
             return;
         }
 
@@ -92,7 +92,7 @@ public abstract class MainScreenMixin extends Screen {
                 opacity = 0.01f;
                 isFading = false;
                 hasFaded = true;
-                button.visible = false;
+                button.setVisible(false);
             }
             button.setAlpha(opacity);
         } else {
